@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "990972309244",
+    "firebase_url": "https://test-c1c13-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "test-c1c13",
+    "storage_bucket": "test-c1c13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990972309244:android:b8628f7cd73a08e6047179",
+        "android_client_info": {
+          "package_name": "com.admin.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ8ljZVkazQr9IGFYEWq4aW1XWQWm8KcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990972309244:android:a794113a4d7c4469047179",
+        "android_client_info": {
+          "package_name": "com.example.asso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ8ljZVkazQr9IGFYEWq4aW1XWQWm8KcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

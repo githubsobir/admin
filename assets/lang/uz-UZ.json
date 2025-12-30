@@ -1,0 +1,17 @@
+{
+  "welcome": "Xush kelibsiz",
+  "enterAccount": "Hisobingizga kiring",
+
+  "login": "Login",
+  "enterLogin": "Loginni kiriting",
+  "mustLogin": "Login kiritilishi shart",
+
+  "password": "Parol",
+  "enterPassword": "Parolni kiriting",
+  "passwordMust": "Parol kiritilishi shart",
+  "passwordLength": "Parol kamida 6 ta belgidan iborat bo\\'lishi kerak",
+  "workPage": "Ishchi oyna",
+  "productAdd": "Maxsulot qo'shish",
+  "workEmployee": "Xodimlar bilan ishlash",
+  "billing": "Hisobot"
+}
